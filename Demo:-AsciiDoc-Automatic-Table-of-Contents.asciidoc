@@ -20,4 +20,6 @@ Insert `:toc:` at the top of the document.
 
 = See Also
 
-* https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
+* (AsciiDoc Syntax Quick Reference)[https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/]
+
+* [My Stack Overflow answer for which I made this demo repo]()
