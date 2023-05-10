@@ -1,3 +1,6 @@
+:toc:
+
+
 # How-To
 
 GitHub _can_ be coaxed into creating a Table of Contents for a wiki page.
