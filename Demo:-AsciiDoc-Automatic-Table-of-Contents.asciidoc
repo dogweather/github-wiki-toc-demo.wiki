@@ -1,0 +1,15 @@
+# How-To
+
+GitHub _can_ be coaxed into creating a Table of Contents for a wiki page.
+
+## Step 1
+
+Set the page's **Edit mode** to `AsciiDoc`.
+
+## Step 2
+
+Create document sections using `#`, `##`, `###`, etc.
+
+## Step 3
+
+Insert `:toc:` at the top of the document.
