@@ -3,7 +3,7 @@
 
 = How-To
 
-*GitHub auto-generated the table of contents, above.*  GitHub seems to use a hybrid AsciiDoc/Markdown sytnax. (??)
+*GitHub auto-generated the table of contents, above.*  GitHub seems to use a hybrid AsciiDoc/Markdown sytnax. (?)
 
 
 == Step 1
