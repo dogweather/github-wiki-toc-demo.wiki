@@ -1,19 +1,19 @@
 :toc:
 
 
-# How-To
+= How-To
 
 *GitHub auto-generated the table of contents, above.*
 
 
-## Step 1
+== Step 1
 
 Set the page's **Edit mode** to `AsciiDoc`.
 
-## Step 2
+== Step 2
 
 Create document sections using `\#`, `\##`, `\###`, etc.
 
-## Step 3
+== Step 3
 
 Insert `:toc:` at the top of the document.
