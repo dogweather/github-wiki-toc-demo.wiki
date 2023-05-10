@@ -12,7 +12,7 @@ Set the page's **Edit mode** to `AsciiDoc`.
 
 == Step 2
 
-Create document sections using *=*, *==*, etc. or *\#*, *##*...
+Create document sections using *=*, *==*... or *\#*, *##*...
 
 == Step 3
 
