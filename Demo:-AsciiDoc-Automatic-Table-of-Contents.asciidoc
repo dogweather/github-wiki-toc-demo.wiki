@@ -18,8 +18,12 @@ Create document sections using *=*, *==*... or *\#*, *##*...
 
 Insert `:toc:` at the top of the document.
 
-= See Also
+== See Also
 
 * https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/[AsciiDoc Syntax Quick Reference]
 
 * https://stackoverflow.com/a/59400132/106906[My Stack Overflow answer for which I made this demo repo]
+
+=== But not this
+
+Simply testing a sub-topic.
