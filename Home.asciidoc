@@ -1,6 +1,8 @@
-= Demo: Automatic TOC with AsciiDoc
 
 :toc:
+
+
+= Demo: Automatic TOC with AsciiDoc
 
 *GitHub auto-generated the table of contents, above.*  GitHub seems to use a hybrid AsciiDoc/Markdown sytnax. (?)
 
