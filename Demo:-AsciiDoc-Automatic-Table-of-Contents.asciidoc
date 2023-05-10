@@ -3,7 +3,8 @@
 
 # How-To
 
-GitHub _can_ be coaxed into creating a Table of Contents for a wiki page.
+*GitHub auto-generated the table of contents, above.*
+
 
 ## Step 1
 
